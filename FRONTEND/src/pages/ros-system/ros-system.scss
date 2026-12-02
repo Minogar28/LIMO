@@ -1,0 +1,43 @@
+.ros-system {
+  @apply flex flex-col gap-3;
+
+  &__select {
+    @apply flex flex-col gap-1 text-xs text-panel-muted;
+
+    select {
+      @apply rounded-lg border border-panel-border bg-slate-900/60 px-2 py-1.5 text-sm text-slate-100 outline-none;
+    }
+  }
+}
+
+.topic-check {
+  @apply flex flex-col gap-2 rounded-lg border border-panel-border bg-slate-900/40 p-3;
+
+  &__head {
+    @apply flex items-center justify-between gap-2;
+  }
+
+  &__step {
+    @apply text-[11px] font-semibold uppercase tracking-wider text-sky-400;
+  }
+
+  &__title {
+    @apply text-sm font-medium text-slate-100;
+  }
+
+  &__result {
+    @apply flex flex-wrap items-center gap-2;
+  }
+
+  &__details {
+    @apply w-full text-xs text-panel-muted;
+
+    summary {
+      @apply cursor-pointer select-none;
+    }
+
+    ul {
+      @apply mt-1 max-h-40 overflow-y-auto font-mono;
+    }
+  }
+}

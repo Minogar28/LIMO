@@ -1,0 +1,71 @@
+.log-console {
+  @apply flex flex-col gap-3;
+
+  &__toolbar {
+    @apply flex flex-wrap items-center gap-2;
+  }
+
+  &__filters {
+    @apply flex flex-wrap gap-1;
+
+    button {
+      @apply rounded-md border border-panel-border px-2 py-1 text-xs text-panel-muted transition hover:text-slate-200;
+
+      &.is-active {
+        @apply border-sky-500 bg-sky-500/15 text-sky-200;
+      }
+    }
+  }
+
+  &__search {
+    @apply min-w-[160px] flex-1 rounded-md border border-panel-border bg-slate-900/60 px-2 py-1 text-xs text-slate-100 outline-none focus:border-sky-500;
+  }
+
+  &__autoscroll {
+    @apply flex items-center gap-1 text-xs text-panel-muted;
+  }
+
+  &__output {
+    @apply h-80 overflow-y-auto rounded-lg border border-panel-border bg-black/60 p-2 font-mono text-xs leading-relaxed;
+  }
+
+  &__empty {
+    @apply p-2 text-panel-muted;
+  }
+}
+
+.log-line {
+  @apply flex gap-2 whitespace-pre-wrap break-all text-slate-300;
+
+  &--error {
+    @apply text-rose-300;
+  }
+
+  &--warn {
+    @apply text-amber-300;
+  }
+
+  &--ok {
+    @apply text-emerald-300;
+  }
+
+  &__time {
+    @apply shrink-0 text-slate-600;
+  }
+
+  &__source {
+    @apply w-20 shrink-0 truncate text-sky-400;
+
+    &--system {
+      @apply text-fuchsia-400;
+    }
+
+    &--userScript {
+      @apply text-emerald-400;
+    }
+
+    &--cameraDriver {
+      @apply text-amber-400;
+    }
+  }
+}

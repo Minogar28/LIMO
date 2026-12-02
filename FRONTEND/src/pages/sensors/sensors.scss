@@ -1,0 +1,87 @@
+.sensors-panel {
+  @apply grid grid-cols-1 gap-4 lg:grid-cols-2;
+}
+
+.sensor-view {
+  @apply flex min-w-0 flex-col gap-2;
+
+  &__head {
+    @apply flex items-center justify-between gap-2;
+  }
+
+  &__title {
+    @apply text-sm font-medium text-slate-100;
+  }
+
+  &__toolbar {
+    @apply flex flex-wrap items-center gap-2 text-xs text-panel-muted;
+
+    select {
+      @apply min-w-0 max-w-full flex-1 rounded-md border border-panel-border bg-slate-900/60 px-2 py-1 font-mono text-xs text-slate-100 outline-none focus:border-sky-500;
+    }
+
+    > button {
+      @apply rounded-md border border-panel-border px-2 py-1 text-slate-300 hover:border-sky-500 disabled:opacity-40;
+    }
+
+    label {
+      @apply flex items-center gap-1;
+    }
+
+    input[type='checkbox'] {
+      @apply h-3.5 w-3.5 accent-sky-500;
+    }
+  }
+
+  &__segmented {
+    @apply flex overflow-hidden rounded-md border border-panel-border;
+
+    button {
+      @apply px-2 py-1 text-slate-400 transition hover:text-slate-100;
+
+      &.is-active {
+        @apply bg-sky-500/20 text-sky-200;
+      }
+    }
+  }
+
+  &__stat {
+    @apply flex-1 text-right;
+
+    strong {
+      @apply font-mono text-slate-100;
+    }
+  }
+
+  &__screen {
+    @apply relative flex items-center justify-center overflow-hidden rounded-lg border border-panel-border bg-black;
+
+    &--camera {
+      @apply aspect-[4/3];
+
+      img {
+        @apply h-full w-full object-contain;
+      }
+    }
+
+    &--lidar {
+      @apply aspect-square bg-slate-950;
+
+      canvas {
+        @apply h-full w-full;
+      }
+    }
+  }
+
+  &__hint {
+    @apply absolute inset-x-3 bottom-3 rounded-md bg-black/70 px-3 py-2 text-center text-xs text-slate-300;
+  }
+
+  &__footer {
+    @apply text-[11px] text-panel-muted;
+
+    code {
+      @apply font-mono text-sky-300;
+    }
+  }
+}

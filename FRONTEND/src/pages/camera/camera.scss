@@ -1,0 +1,83 @@
+.camera-panel {
+  @apply flex flex-col gap-4;
+
+  &__device {
+    @apply flex flex-col gap-1 text-sm text-panel-muted;
+
+    select {
+      @apply rounded-lg border border-panel-border bg-slate-900/60 px-3 py-2 font-mono text-sm text-slate-100 outline-none;
+    }
+  }
+
+  &__toggles {
+    @apply grid grid-cols-1 gap-2 sm:grid-cols-2;
+  }
+
+  &__sliders {
+    @apply grid grid-cols-1 gap-3 md:grid-cols-2;
+  }
+
+  &__empty {
+    @apply text-sm text-panel-muted;
+  }
+}
+
+.camera-slider {
+  @apply flex flex-col gap-2 rounded-lg border border-panel-border bg-slate-900/40 p-3;
+
+  &--locked {
+    @apply border-amber-500/30;
+  }
+
+  &__head {
+    @apply flex items-center justify-between text-sm;
+
+    label {
+      @apply font-medium text-slate-100;
+    }
+  }
+
+  &__value {
+    @apply flex items-center gap-2 font-mono text-sky-300;
+  }
+
+  &__sync {
+    @apply inline-block h-3 w-3 animate-spin rounded-full border-2 border-sky-400/30 border-t-sky-400;
+  }
+
+  input[type='range'] {
+    @apply w-full cursor-pointer accent-sky-500;
+  }
+
+  &__foot {
+    @apply flex justify-between font-mono text-[11px] text-panel-muted;
+  }
+
+  &__lock {
+    @apply text-[11px] text-amber-300;
+  }
+}
+
+.camera-toggle {
+  @apply flex items-center justify-between gap-3 rounded-lg border border-panel-border bg-slate-900/40 px-3 py-2 text-sm text-slate-200;
+
+  &__switch {
+    @apply relative h-6 w-11 shrink-0 rounded-full bg-slate-600 transition;
+
+    &--on {
+      @apply bg-sky-500;
+    }
+
+    &:disabled {
+      @apply opacity-50;
+    }
+  }
+
+  &__thumb {
+    @apply absolute left-0.5 top-0.5 h-5 w-5 rounded-full bg-white transition-transform;
+  }
+
+  &__switch--on &__thumb {
+    @apply translate-x-5;
+  }
+}

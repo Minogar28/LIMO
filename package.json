@@ -1,0 +1,17 @@
+{
+  "name": "limo-control-panel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Panel web local (Windows) para controlar un AgileX LIMO Pro por SSH: roscore, LiDAR, cámara y seguidor de personas.",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -k -n server,client -c cyan,magenta \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "typecheck": "npm --prefix server run typecheck && npm --prefix client run typecheck",
+    "build": "npm --prefix server run build && npm --prefix client run build"
+  },
+  "devDependencies": {
+    "concurrently": "9.1.0"
+  }
+}

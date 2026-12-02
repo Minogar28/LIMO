@@ -1,0 +1,30 @@
+.connection-form {
+  @apply grid grid-cols-1 gap-3 sm:grid-cols-2;
+
+  &__submit {
+    @apply sm:col-span-2 mt-1;
+  }
+}
+
+.connection-panel {
+  &__info {
+    @apply flex flex-col gap-3;
+
+    dl {
+      @apply grid gap-x-4 gap-y-1 text-sm;
+      grid-template-columns: max-content 1fr;
+    }
+
+    dt {
+      @apply text-panel-muted;
+    }
+
+    dd {
+      @apply font-mono text-slate-200 truncate;
+    }
+  }
+
+  &__note {
+    @apply text-xs text-panel-muted;
+  }
+}

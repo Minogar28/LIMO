@@ -1,0 +1,42 @@
+[
+  {
+    "id": "navegacion-por-marcadores-aruco-11f424",
+    "name": "Navegación por marcadores ArUco",
+    "description": "Reconoce marcadores ArUco con la cámara y se desplaza entre ellos en el orden de _secuencia. Etapa A: solo detecta. B: solo gira. C: navegación completa con freno por LiDAR.",
+    "fileName": "navegacion_aruco_limo.py",
+    "defaultArgs": "_etapa:=A _secuencia:=0,1,2,3 _tam_marcador:=0.10 _v_max:=0.12 _w_max:=0.5",
+    "sizeBytes": 17726,
+    "createdAt": "2026-12-01T22:17:40.917Z",
+    "updatedAt": "2026-12-01T22:17:40.917Z"
+  },
+  {
+    "id": "seguidor-de-personas-2e363c",
+    "name": "Seguidor de personas",
+    "description": "Detecta personas con HOG y las sigue manteniendo d_objetivo (Guía 7).",
+    "fileName": "seguidor_personas_limo.py",
+    "defaultArgs": "_v_max:=0.15 _w_max:=0.35 _d_objetivo:=1.5 _offset_lidar_rad:=0.0 _publicar_debug:=true",
+    "sizeBytes": 18483,
+    "createdAt": "2026-12-01T22:17:40.921Z",
+    "updatedAt": "2026-12-01T22:17:40.921Z"
+  },
+  {
+    "id": "navegacion-aruco-limo-2df376",
+    "name": "navegacion aruco limo",
+    "description": "",
+    "fileName": "navegacion_aruco_limo.py",
+    "defaultArgs": "",
+    "sizeBytes": 17726,
+    "createdAt": "2026-12-01T22:17:40.929Z",
+    "updatedAt": "2026-12-01T22:17:40.929Z"
+  },
+  {
+    "id": "reto7-con-voz-5277a9",
+    "name": "reto7 con voz",
+    "description": "VOz",
+    "fileName": "reto7_con_voz.py",
+    "defaultArgs": "",
+    "sizeBytes": 10808,
+    "createdAt": "2026-12-02T17:47:17.865Z",
+    "updatedAt": "2026-12-02T17:47:17.865Z"
+  }
+]

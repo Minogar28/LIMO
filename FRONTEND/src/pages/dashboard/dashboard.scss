@@ -1,0 +1,55 @@
+.dashboard {
+  @apply mx-auto flex min-h-screen max-w-[1600px] flex-col gap-5 px-4 py-6 lg:px-8;
+
+  &__header {
+    @apply flex flex-wrap items-center justify-between gap-3;
+
+    h1 {
+      @apply text-2xl font-bold tracking-tight text-slate-50;
+    }
+
+    p {
+      @apply text-sm text-panel-muted;
+    }
+  }
+
+  &__grid {
+    @apply grid grid-cols-1 gap-5 xl:grid-cols-5;
+  }
+
+  &__column {
+    @apply flex flex-col gap-5 xl:col-span-2;
+
+    &--wide {
+      @apply xl:col-span-3;
+    }
+  }
+}
+
+.startup-checklist {
+  @apply flex flex-col gap-3 rounded-xl border border-panel-border bg-panel-card px-5 py-4;
+
+  &__bar {
+    @apply h-1.5 overflow-hidden rounded-full bg-slate-800;
+
+    div {
+      @apply h-full rounded-full bg-gradient-to-r from-sky-500 to-emerald-400 transition-all duration-500;
+    }
+  }
+
+  ol {
+    @apply flex flex-wrap gap-x-6 gap-y-2 text-sm text-panel-muted;
+  }
+
+  li {
+    @apply flex items-center gap-2;
+
+    &.is-done {
+      @apply text-emerald-300;
+    }
+  }
+
+  &__index {
+    @apply flex h-5 w-5 items-center justify-center rounded-full border border-current text-[10px] font-bold;
+  }
+}

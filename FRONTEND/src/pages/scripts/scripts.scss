@@ -1,0 +1,181 @@
+.scripts-panel {
+  @apply flex flex-col gap-4;
+
+  &__empty {
+    @apply text-sm text-panel-muted;
+  }
+
+  &__list {
+    @apply flex flex-col gap-2;
+  }
+
+  &__active {
+    @apply rounded-md bg-black/30 px-3 py-2 font-mono text-xs text-emerald-300;
+  }
+}
+
+.script-field {
+  @apply flex flex-col gap-1 text-sm text-panel-muted;
+
+  &--wide {
+    @apply sm:col-span-2;
+  }
+
+  input:not([type='file']):not([type='checkbox']),
+  textarea {
+    @apply rounded-lg border border-panel-border bg-slate-900/60 px-3 py-2 text-slate-100 outline-none transition focus:border-sky-500 disabled:opacity-50;
+  }
+
+  input[type='file'] {
+    @apply text-xs text-slate-300 file:mr-3 file:rounded-md file:border-0 file:bg-slate-700 file:px-3 file:py-1.5 file:text-slate-100;
+  }
+}
+
+.script-upload,
+.script-edit {
+  @apply grid grid-cols-1 gap-3 rounded-lg border border-sky-500/30 bg-sky-500/5 p-3 sm:grid-cols-2;
+
+  &__actions {
+    @apply flex flex-wrap gap-2 sm:col-span-2;
+  }
+}
+
+.script-edit {
+  @apply mt-2 border-panel-border bg-slate-900/40;
+}
+
+.script-item {
+  @apply rounded-lg border border-panel-border bg-slate-900/40 p-3 transition;
+
+  &--selected {
+    @apply border-sky-500 bg-sky-500/10;
+  }
+
+  &__main {
+    @apply flex w-full items-start gap-3 text-left disabled:cursor-not-allowed;
+  }
+
+  &__radio {
+    @apply mt-0.5 text-sky-400;
+  }
+
+  &__text {
+    @apply flex min-w-0 flex-col gap-0.5;
+  }
+
+  &__name {
+    @apply flex flex-wrap items-center gap-2 text-sm font-semibold text-slate-100;
+  }
+
+  &__running {
+    @apply rounded bg-emerald-500/20 px-1.5 py-0.5 text-[10px] font-semibold not-italic uppercase text-emerald-300;
+  }
+
+  &__description {
+    @apply text-xs text-slate-300;
+  }
+
+  &__meta {
+    @apply font-mono text-[11px] text-panel-muted;
+  }
+
+  &__tools {
+    @apply mt-2 flex flex-wrap gap-2 pl-7;
+
+    button {
+      @apply rounded-md border border-panel-border px-2 py-1 text-xs text-slate-300 transition hover:border-sky-500 disabled:cursor-not-allowed disabled:opacity-40;
+
+      &.is-danger {
+        @apply hover:border-rose-500 hover:text-rose-300;
+      }
+    }
+  }
+}
+
+.script-code {
+  @apply overflow-hidden rounded-lg border border-panel-border bg-black/60;
+
+  &__head {
+    @apply flex items-center justify-between border-b border-panel-border px-3 py-1.5 text-xs text-panel-muted;
+  }
+
+  pre {
+    @apply max-h-96 overflow-auto p-3 font-mono text-xs leading-relaxed text-slate-200;
+  }
+}
+
+.script-runner {
+  @apply flex flex-col gap-3 rounded-lg border border-panel-border bg-slate-900/40 p-3;
+
+  &__title {
+    @apply text-sm text-panel-muted;
+
+    strong {
+      @apply text-slate-100;
+    }
+  }
+
+  &__options {
+    @apply flex flex-wrap items-center gap-3 text-sm text-slate-300;
+
+    button {
+      @apply rounded-md border border-sky-500/50 bg-sky-500/10 px-2 py-1 font-mono text-xs text-sky-200 disabled:opacity-40;
+    }
+
+    label {
+      @apply flex items-center gap-2;
+    }
+
+    input[type='checkbox'] {
+      @apply h-4 w-4 accent-sky-500;
+    }
+  }
+
+  &__actions {
+    @apply flex flex-wrap items-center gap-2;
+  }
+
+  &__estop {
+    @apply ml-auto rounded-lg border-2 border-rose-500 bg-rose-600/20 px-4 py-2 text-sm font-bold tracking-wide text-rose-200 transition;
+
+    &:hover:not(:disabled) {
+      @apply bg-rose-600 text-white;
+    }
+
+    &:disabled {
+      @apply cursor-not-allowed opacity-40;
+    }
+  }
+}
+
+.script-telemetry {
+  @apply relative flex flex-col gap-3 rounded-lg border border-panel-border bg-black/30 p-3 sm:flex-row sm:items-center;
+
+  &__empty {
+    @apply text-xs text-panel-muted;
+
+    code {
+      @apply font-mono text-sky-300;
+    }
+  }
+
+  &__state {
+    @apply min-w-[130px] rounded-lg bg-emerald-500/20 px-4 py-3 text-center text-lg font-bold tracking-wider text-emerald-300;
+  }
+
+  &__grid {
+    @apply grid flex-1 grid-cols-2 gap-2 sm:grid-cols-3;
+
+    dt {
+      @apply text-[11px] uppercase tracking-wide text-panel-muted;
+    }
+
+    dd {
+      @apply truncate font-mono text-sm text-slate-100;
+    }
+  }
+
+  &__time {
+    @apply absolute right-2 top-1 font-mono text-[10px] text-slate-600;
+  }
+}

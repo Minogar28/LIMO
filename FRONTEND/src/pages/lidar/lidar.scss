@@ -1,0 +1,51 @@
+.lidar-panel {
+  @apply flex flex-col gap-3;
+
+  &__hint {
+    @apply text-xs text-panel-muted;
+  }
+
+  &__title {
+    @apply text-sm font-medium text-slate-100;
+  }
+
+  &__scan {
+    @apply flex flex-wrap items-center gap-2 text-sm text-panel-muted;
+  }
+
+  &__calibration {
+    @apply flex flex-col gap-3 rounded-lg border border-panel-border bg-slate-900/40 p-3;
+  }
+
+  &__calibration-head {
+    @apply flex items-start justify-between gap-2;
+  }
+}
+
+.calibration-result {
+  @apply flex flex-col gap-2;
+
+  &__metrics {
+    @apply grid grid-cols-3 gap-2;
+
+    div {
+      @apply flex flex-col rounded-md bg-black/30 px-2 py-1.5;
+    }
+
+    span {
+      @apply text-[11px] uppercase tracking-wide text-panel-muted;
+    }
+
+    strong {
+      @apply font-mono text-base text-slate-100;
+    }
+  }
+
+  &__warnings {
+    @apply flex flex-col gap-1 text-xs text-amber-300;
+  }
+
+  &__time {
+    @apply text-[11px] text-panel-muted;
+  }
+}
